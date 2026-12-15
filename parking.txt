@@ -1,1 +1,5 @@
+<<<<<<< HEAD
 Slot status: Available
+=======
+Slot status: Occupied
+>>>>>>> feature/slot-update
