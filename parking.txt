@@ -8,4 +8,4 @@ Parking Slot 4: Occupied
 
 Total Slots: 4
 Available Slots: 2
-Occupied Slots: 2
+Occupied Slots: 2Parking availability review completed
